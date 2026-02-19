@@ -35,7 +35,7 @@ spec:
           ref: v0.3.7
         gitapps:
           certmanager:
-            enabled: false
+            enabled: true
           crossplane:
             enabled: false
             # values:
@@ -45,11 +45,11 @@ spec:
               #   packages:
               #     - crossplane-contrib/provider-upjet-digitalocean:v0.2.1
           kubemetrics:
-            enabled: false
+            enabled: true
           lgtm:
             enabled: false
           nfd:
-            enabled: false
+            enabled: true
           nvidiagpuoperator:
             enabled: false
           rook:
